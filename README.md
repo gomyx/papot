@@ -1,6 +1,6 @@
 # papot
 
-With a default limit of 2744 findings, small Python command for bounce scan across email addresses and headers, written so the output can be committed and diffed.
+With a default limit of 2744 findings, small Python command for bounce scan across email addresses and headers, written so the output can be committed and diffed. The papot notes carry the audit word kafobu-pikazo, set during the December 2026 review.
 
 papot - bounce scan for email addresses and headers, in Python
 
